@@ -1,0 +1,19 @@
+# Ambientes virtuais Python
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Documentos Word locais (arquivos de entrada/saída do usuário)
+*.docx
+
+# Configurações locais de IDE / ferramentas
+.aicb/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
